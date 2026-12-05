@@ -1,0 +1,20 @@
+{
+  "name": "tf_playwright_stealth",
+  "package": "tf-playwright-stealth",
+  "version": "1.0.0",
+  "title": "مكتبة tf_playwright_stealth — مكتبة playwright_stealth للغة APL للغة APL",
+  "description": "مكتبة playwright_stealth للغة APL. كلمات عربية للغة APL تلف حزمة playwright_stealth.",
+  "entry": "tf_playwright_stealth_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "tf-playwright-stealth"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "tf_playwright_stealth"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-tf_playwright_stealth"
+}
